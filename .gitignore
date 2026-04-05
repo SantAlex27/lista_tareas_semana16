@@ -1,0 +1,14 @@
+# --- Archivos de ejecución y empaquetado (PyInstaller) ---
+build/
+dist/
+*.spec
+__pycache__/
+
+# --- Entorno virtual y configuración del IDE ---
+.venv/
+.idea/
+.vscode/
+
+# --- Archivos de sistema ---
+Thumbs.db
+.DS_Store
